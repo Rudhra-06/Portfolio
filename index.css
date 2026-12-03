@@ -1124,3 +1124,77 @@ a {
         transition: none;
     }
 }
+
+
+/* ==================================
+   CASUAL PHOTO - VINTAGE AESTHETIC
+================================== */
+
+.about-photo-panel {
+    background: #D98D9A;
+    padding: 18px;
+    border: 1px solid #5B0F1B;
+}
+
+.casual-photo {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    isolation: isolate;
+
+    /* Vintage rose backdrop */
+    background:
+        radial-gradient(ellipse at 50% 40%,
+            #F5C7D0 0%,
+            #D98D9A 55%,
+            #8F4652 100%);
+
+    border: 5px solid #E3D7DC;
+    outline: 1px solid #5B0F1B;
+    box-shadow:
+        0 8px 20px rgba(62, 9, 17, 0.18),
+        inset 0 0 25px rgba(62, 9, 17, 0.15);
+}
+
+.casual-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    object-fit: cover;
+    object-position: center 25%;
+
+    /* Warm vintage film treatment */
+    filter:
+        sepia(16%) saturate(85%) contrast(94%) brightness(96%);
+
+    transition: transform 0.6s ease;
+}
+
+/* Soft photographic vignette */
+.casual-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background:
+        linear-gradient(0deg,
+            rgba(62, 9, 17, 0.22),
+            transparent 35%),
+        radial-gradient(ellipse,
+            transparent 50%,
+            rgba(62, 9, 17, 0.22) 100%);
+
+    mix-blend-mode: multiply;
+}
+
+/* Gentle hover movement */
+.casual-photo:hover img {
+    transform: scale(1.04);
+}
+
+.photo-caption {
+    color: #3E0911;
+    font-family: "DM Mono", monospace;
+}
